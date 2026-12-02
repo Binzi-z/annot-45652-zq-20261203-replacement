@@ -1,0 +1,60 @@
+{
+  "batch": [
+    100,
+    119
+  ],
+  "scans": [
+    {
+      "id": "A1",
+      "device": "A",
+      "range": [
+        100,
+        108
+      ],
+      "type": "clear"
+    },
+    {
+      "id": "B1",
+      "device": "B",
+      "range": [
+        108,
+        115
+      ],
+      "type": "damage"
+    },
+    {
+      "id": "B2",
+      "device": "B",
+      "range": [
+        114,
+        117
+      ],
+      "type": "damage",
+      "rechecks": "B1"
+    },
+    {
+      "id": "A2",
+      "device": "A",
+      "range": [
+        112,
+        113
+      ],
+      "type": "clear",
+      "rechecks": "B1"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "J1",
+      "range": [
+        112,
+        114
+      ],
+      "seen": [
+        "A2",
+        "B2"
+      ],
+      "type": "damage"
+    }
+  ]
+}

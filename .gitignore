@@ -1,0 +1,4 @@
+.env
+*.key
+*.exe
+coverage.out
